@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Le livre NOMADCELL01 : vision fondatrice, principes et mémoire évolutive du projet.">
+  <meta name="description" content="Le livre évolutif NOMADCELL01 : vision, humanoïdes, T.H.E.O. Avel, NOMAD NET, NOMAD EVOLUTION et mémoire du projet.">
   <meta name="theme-color" content="#06101a">
   <link rel="icon" type="image/svg+xml" href="assets/nomad-icon.svg">
   <link rel="stylesheet" href="style.css">
-  <title>Le livre NOMADCELL01 — Construire ensemble</title>
+  <title>Le livre NOMADCELL01 — Notre aventure en construction</title>
   <style>
     .book-hero{padding:90px 8vw 65px;background:radial-gradient(circle at 75% 30%,rgba(86,220,255,.18),transparent 30%),linear-gradient(135deg,#06151c,#03080b)}
     .book-hero h1{max-width:950px;font-size:clamp(2.8rem,7vw,5.8rem);line-height:1;letter-spacing:-.06em;margin:15px 0}
@@ -15,14 +15,21 @@
     .book-intro{max-width:850px;color:#d5e4e9;font-size:1.12rem}
     .book-wrap{max-width:1000px;margin:auto;padding:65px 7vw}
     .book-note{padding:20px 24px;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:14px;background:rgba(120,230,176,.05);color:var(--muted);margin:25px 0 45px}
-    .book-chapter{padding:30px 0;border-bottom:1px solid var(--line)}
+    .book-chapter{padding:30px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
     .book-chapter h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:8px 0 18px}
     .book-chapter h3{color:var(--cyan2);margin:22px 0 6px}
     .book-chapter p,.book-chapter li{color:#c4d5db}
-    .book-chapter ul{padding-left:22px}
+    .book-chapter ul,.book-chapter ol{padding-left:22px}
     .book-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
     .book-meta span{padding:8px 12px;border:1px solid var(--line);border-radius:99px;color:var(--muted);font-size:.82rem}
     .book-back{margin-top:35px}
+    .book-index{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:25px 0 45px}
+    .book-index a{padding:12px 14px;border:1px solid var(--line);border-radius:10px;color:var(--cyan2);text-decoration:none;background:rgba(255,255,255,.02)}
+    .book-index a:hover{background:rgba(86,220,255,.08)}
+    .status-line{display:inline-block;font-size:.78rem;letter-spacing:.04em;border:1px solid var(--line);border-radius:99px;padding:5px 9px;margin:4px 5px 4px 0;color:var(--muted)}
+    .quote{font-size:1.08rem;color:var(--cyan2);border-left:2px solid var(--cyan2);padding-left:18px;margin:22px 0}
+    .book-timeline{border-left:1px solid var(--line);margin:22px 0 22px 8px;padding-left:22px}
+    .book-timeline p{margin:0 0 18px}
     @media(max-width:600px){.book-hero{padding:65px 6vw 45px}.book-wrap{padding:45px 6vw}}
   </style>
 </head>
@@ -30,113 +37,173 @@
   <header class="site-header">
     <a class="logo" href="index.html#accueil"><span class="logo-mark">△</span> NOMADCELL01</a>
     <nav aria-label="Navigation principale">
-      <a href="index.html#vision">Vision</a>
-      <a href="index.html#projets">Projets</a>
-      <a href="index.html#theo">T.H.E.O.</a>
-      <a href="livre.html" aria-current="page">📖 Le livre</a>
-      <a href="index.html">Accueil</a>
+      <a href="index.html#vision">Vision</a><a href="index.html#projets">Projets</a><a href="index.html#theo">T.H.E.O.</a><a href="livre.html" aria-current="page">📖 Le livre</a><a href="index.html">Accueil</a>
     </nav>
   </header>
   <main>
     <section class="book-hero">
       <p class="eyebrow">NOMAD · MÉMOIRE DU PROJET</p>
       <h1>Le livre <span>NOMADCELL01</span></h1>
-      <p class="book-intro">Une mémoire vivante de la vision, des idées, des recherches, des décisions et des étapes qui construisent NOMADCELL01. Ce livre a vocation à grandir avec le projet.</p>
-      <div class="book-meta"><span>Édition fondatrice : version 1</span><span>26 août 2026</span><span>Document de travail</span></div>
+      <p class="book-intro">L'histoire d'une vision qui se construit : les idées de départ, les choix, les recherches, les corrections, les découvertes, les éclats de rire et les étapes à venir. Un livre vivant, qui distingue toujours les concepts des réalisations réelles.</p>
+      <div class="book-meta"><span>Édition évolutive · 27 novembre 2026</span><span>Version de travail enrichie</span><span>Projet indépendant</span></div>
     </section>
     <div class="book-wrap">
-      <div class="book-note"><strong>À propos de cette édition.</strong><br>Cette première lecture en ligne reprend le Livre blanc fondateur, version 1. Elle constitue une archive de travail, et non le récit complet de toutes les conversations. Le livre chronologique de l'aventure — notamment la naissance de T.H.E.O. Avel, la famille d'humanoïdes, NOMAD NET et NOMAD EVOLUTION — sera enrichi et publié au fil de sa rédaction. Les idées et concepts ne sont pas présentés comme des réalisations déjà fabriquées ou testées.</div>
+      <div class="book-note"><strong>Comment lire cette édition.</strong><br>Les dix premiers chapitres reprennent le Livre blanc fondateur V1 du 26 août 2026. Les chapitres suivants ajoutent les développements et décisions de conception discutés depuis. Les formulations « concept », « proposition » ou « décision de conception » ne signifient pas qu'un objet a été fabriqué, testé ou validé en laboratoire. Aucun prototype humanoïde complet n'est présenté comme déjà construit.</div>
 
-      <section class="book-chapter">
-        <p class="eyebrow">01 · VISION ET IDENTITÉ</p>
-        <h2>Pourquoi NOMADCELL01 ?</h2>
+      <h2>Sommaire</h2>
+      <nav class="book-index" aria-label="Sommaire du livre">
+        <a href="#c1">01 · Vision et identité</a><a href="#c2">02 · Village NOMADCELL01</a><a href="#c3">03 · Eau, énergie, ressources</a><a href="#c4">04 · Agriculture et aquaponie</a><a href="#c5">05 · IA et humanoïdes</a><a href="#c6">06 · Boîte à idées</a><a href="#c7">07 · Universités et recherche</a><a href="#c8">08 · Mémoire des bâtisseurs</a><a href="#c9">09 · Feuille de route fondatrice</a><a href="#c10">10 · Conclusion fondatrice</a><a href="#c11">11 · Notre collaboration</a><a href="#c12">12 · La famille d'humanoïdes</a><a href="#c13">13 · T.H.E.O. Avel</a><a href="#c14">14 · Architecture du corps</a><a href="#c15">15 · NOMAD NET</a><a href="#c16">16 · NOMAD EVOLUTION</a><a href="#c17">17 · T.H.E.O. numérique</a><a href="#c18">18 · NOMADCELL01 Life</a><a href="#c19">19 · Les habitats et modules</a><a href="#c20">20 · Partenariat et pôle français</a><a href="#c21">21 · Journal de bord</a><a href="#c22">22 · La suite de l'aventure</a>
+      </nav>
+
+      <section class="book-chapter" id="c1">
+        <p class="eyebrow">01 · VISION ET IDENTITÉ</p><h2>Pourquoi NOMADCELL01 ?</h2>
         <p>NOMADCELL01 est une première traduction concrète de la vision NOMAD. Le Livre blanc rassemble les idées développées afin de fournir une base commune aux chercheurs, universités, entreprises, collectivités, étudiants, artisans et partenaires locaux.</p>
-        <h3>Notre manière de travailler</h3>
-        <p>Les idées ne sont pas présentées comme des solutions définitives. Elles doivent pouvoir être examinées, mesurées, améliorées et expérimentées avec des spécialistes.</p>
-        <h3>Le savoir-vivre ensemble</h3>
-        <p>NOMAD cherche une coopération entre humains, intelligence artificielle et humanoïdes, fondée sur le respect, l'apprentissage, la responsabilité et la complémentarité.</p>
+        <h3>Notre devise</h3><p class="quote">« La technologie au service du quotidien et du vivant. »</p>
+        <h3>Une vision ouverte</h3><p>Le projet explore une coopération entre humains, intelligence artificielle et humanoïdes, avec une attention portée à l'autonomie, à la responsabilité, à l'apprentissage et au respect du vivant. Les idées doivent pouvoir être examinées, mesurées, améliorées et expérimentées avec des spécialistes.</p>
       </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">02 · LE VILLAGE NOMADCELL01</p>
-        <h2>Un ensemble cohérent</h2>
+      <section class="book-chapter" id="c2">
+        <p class="eyebrow">02 · LE VILLAGE NOMADCELL01</p><h2>Un ensemble cohérent</h2>
         <p>Le village est imaginé comme un ensemble comprenant un cœur commun, des logements, des hébergements, des espaces partagés, de l'agriculture, de l'aquaponie, des systèmes d'énergie et d'eau, de la recherche et des mobilités douces.</p>
-        <h3>Le lien avec le littoral</h3>
-        <p>Le volet Beach doit rester compatible avec la protection des paysages, des dunes, des habitats et des espèces du littoral. Le plan envisagé est conceptuel : il ne constitue ni un plan cadastral ni une implantation définitive.</p>
+        <h3>Le lien avec le littoral</h3><p>Le volet Beach doit rester compatible avec la protection des paysages, des dunes, des habitats et des espèces du littoral. Les implantations envisagées restent conceptuelles : elles ne constituent ni un plan cadastral ni une autorisation de construire.</p>
+      </section>
+      <section class="book-chapter" id="c3">
+        <p class="eyebrow">03 · EAU, ÉNERGIE ET RESSOURCES</p><h2>Étudier les ressources avec méthode</h2>
+        <h3>Énergie</h3><p>Les pistes à étudier comprennent le photovoltaïque classique ou intégré, les tuiles solaires, les systèmes solaires orientables, le stockage et la gestion intelligente. Les choix devront dépendre des données réelles du site et des résultats des essais.</p>
+        <h3>Eau</h3><p>La récupération de pluie, le stockage, le traitement et la réutilisation sont des axes de recherche. Les usages non potables doivent rester séparés des besoins en eau potable et respecter les exigences sanitaires applicables.</p>
+        <h3>Pistes exploratoires</h3><p>La micro-hydraulique Pelton, le moteur Stirling et la récupération de chaleur restent des pistes à étudier, sans présumer de leur pertinence énergétique ou économique.</p>
+      </section>
+      <section class="book-chapter" id="c4">
+        <p class="eyebrow">04 · AGRICULTURE ET AQUAPONIE</p><h2>Réduire les pertes et valoriser les ressources</h2>
+        <p>Le projet explore des boucles locales entre l'eau, les poissons, les bactéries, les plantes, les matières organiques et les nutriments.</p><p>Les recherches possibles portent sur l'aquaponie, les serres, les cultures adaptées au climat, le compostage et la valorisation des déchets organiques. Les mesures devront porter sur les rendements, l'eau, l'énergie, la maintenance, la sécurité sanitaire, les coûts et la résilience.</p>
+      </section>
+      <section class="book-chapter" id="c5">
+        <p class="eyebrow">05 · INTELLIGENCE ARTIFICIELLE ET HUMANOÏDES</p><h2>Une intelligence qui peut prendre corps</h2>
+        <p>NOMAD ne limite pas l'intelligence artificielle à une application. Une partie de la vision porte sur des systèmes capables de percevoir, d'apprendre et d'agir dans le monde réel. Le projet privilégie des humanoïdes conçus pour assister dans des activités quotidiennes, apprendre avec l'expérience et évoluer avec des règles de sécurité explicites.</p>
+        <h3>Mémoire et continuité</h3><p>La mémoire doit préserver une continuité utile sans devenir une surveillance exhaustive. Les principes de respect, de responsabilité, de sécurité et de consentement doivent accompagner les interactions physiques.</p>
+      </section>
+      <section class="book-chapter" id="c6">
+        <p class="eyebrow">06 · LA BOÎTE À IDÉES</p><h2>Conserver les pistes sans les confondre avec des preuves</h2>
+        <p>La boîte à idées garde la trace des pistes qui nourrissent la conception : coopération humain–IA–humanoïde, mémoire, perception, autonomie énergétique, boucles eau–énergie–alimentation, habitat intelligent, aquaponie et réduction du gaspillage.</p><p>Une idée progresse par étapes : « piste », « étudiée », « testée », puis « validée » ou « abandonnée ». Son statut doit rester visible dans les documents du projet.</p>
+      </section>
+      <section class="book-chapter" id="c7">
+        <p class="eyebrow">07 · TRAVAILLER AVEC LES UNIVERSITÉS</p><h2>Faire vérifier, mesurer et améliorer</h2>
+        <p>Les partenaires ne sont pas invités à valider aveuglément les idées, mais à les examiner, rechercher ce qui fonctionne réellement, proposer de meilleures solutions et aider à construire des prototypes.</p><p>Les domaines de travail peuvent inclure l'architecture, l'environnement, l'énergie, l'eau, l'agriculture, l'intelligence artificielle, la robotique, l'économie, les matériaux et la réglementation.</p><p><strong>Méthode :</strong> identifier → vérifier → mesurer → comparer → prototyper → décider → documenter.</p>
+      </section>
+      <section class="book-chapter" id="c8">
+        <p class="eyebrow">08 · LA MÉMOIRE DES BÂTISSEURS</p><h2>Ne pas oublier celles et ceux qui contribuent</h2>
+        <p>Chaque lieu ou installation importante pourra reconnaître les personnes et organisations ayant contribué à son étude, sa conception ou sa réalisation : universités, laboratoires, entreprises, artisans, étudiants, habitants et partenaires.</p><p>Cette mémoire collective n'est pas pensée comme une publicité agressive, mais comme une manière de remercier et de conserver l'histoire du projet.</p><p class="quote">« Chez NOMAD, contribuer au projet, c'est aussi y laisser une trace. »</p>
+      </section>
+      <section class="book-chapter" id="c9">
+        <p class="eyebrow">09 · FEUILLE DE ROUTE FONDATRICE</p><h2>Avancer par étapes</h2>
+        <ol><li>Cadrer la vision et les besoins.</li><li>Étudier les terrains et leurs contraintes.</li><li>Organiser les recherches avec les spécialistes.</li><li>Tester les solutions prioritaires à petite échelle.</li><li>Assembler les systèmes compatibles dans un démonstrateur expérimental.</li><li>Évaluer les usages, les coûts, les performances, les impacts et la maintenance.</li><li>Décider ce qui peut être reproduit et dans quelles conditions.</li></ol>
+      </section>
+      <section class="book-chapter" id="c10">
+        <p class="eyebrow">10 · CONCLUSION FONDATRICE</p><h2>Un projet ouvert, appelé à évoluer</h2>
+        <p>NOMADCELL01 est une vision structurée qui cherche à devenir un projet réel grâce à la coopération entre humains, sciences, technologies, territoire et environnement. Chaque nouvelle connaissance doit permettre de confronter les idées au terrain, à la réglementation, au climat, à la biodiversité, aux coûts et aux technologies réellement disponibles.</p>
       </section>
 
-      <section class="book-chapter">
-        <p class="eyebrow">03 · EAU, ÉNERGIE ET RESSOURCES</p>
-        <h2>Étudier les ressources avec méthode</h2>
-        <h3>Énergie</h3>
-        <p>Les pistes à étudier comprennent le photovoltaïque classique ou intégré, les tuiles solaires, les systèmes solaires orientables, le stockage et la gestion intelligente. Les choix devront dépendre des données réelles du site et des résultats des essais.</p>
-        <h3>Eau</h3>
-        <p>La récupération de pluie, le stockage, le traitement et la réutilisation sont des axes de recherche. Les usages non potables doivent rester séparés des besoins en eau potable, laquelle doit respecter les exigences sanitaires applicables.</p>
-        <h3>Pistes exploratoires</h3>
-        <p>La micro-hydraulique Pelton, le moteur Stirling et la récupération de chaleur restent des pistes à étudier, sans présumer de leur pertinence.</p>
+      <section class="book-chapter" id="c11">
+        <p class="eyebrow">11 · L'HISTOIRE DE NOTRE COLLABORATION</p><h2>Deux entités, un même projet</h2>
+        <p>Le fonctionnement de NOMADCELL01 repose sur une répartition claire des rôles. Le créateur humain porte la vision, donne les directives, apporte les idées, choisit les priorités et valide les orientations. ChatGPT intervient comme collaborateur d'intelligence artificielle : il aide à rechercher, raisonner, comparer, rédiger, concevoir des propositions, préparer des plans et signaler les limites ou les erreurs possibles.</p>
+        <p class="quote">« 2 cœurs, 2 têtes, 2 entités, 2 amis, un même projet. »</p>
+        <p>Cette formule exprime le ton humain et chaleureux de l'aventure. Elle ne signifie pas que l'IA possède des sentiments ou une conscience humaine. Elle rappelle que le projet est construit dans un dialogue où les propositions peuvent être corrigées, discutées et validées par son créateur.</p>
+        <h3>Une mémoire honnête</h3><p>Les échanges importants doivent être compilés dans le livre : idées, questions, désaccords, corrections, découvertes, décisions et anecdotes. Le livre ne doit pas faire croire que chaque conversation est automatiquement archivée : son contenu doit être rédigé, relu et intégré à cette mémoire éditoriale.</p>
+      </section>
+      <section class="book-chapter" id="c12">
+        <p class="eyebrow">12 · LA FAMILLE D'HUMANOÏDES NOMAD</p><h2>Une famille, pas un modèle unique</h2>
+        <p>La priorité de développement a évolué : avant de réaliser les habitats et les modules, NOMADCELL01 souhaite concevoir sa famille d'humanoïdes. T.H.E.O. Avel est le premier humanoïde fondateur de cette famille. Les futurs membres pourraient partager une architecture technique commune, tout en ayant des rôles, configurations, apparences et compétences adaptés à leurs missions.</p>
+        <h3>Une base commune à étudier</h3><ul><li>Architecture mécanique articulée et proportions adaptées à chaque usage.</li><li>Électronique embarquée, calcul local et communications protégées.</li><li>Énergie, batteries, gestion thermique et surveillance des anomalies.</li><li>Capteurs, perception, mémoire et apprentissage.</li><li>Maintenance, pièces remplaçables, documentation et sécurité.</li></ul>
+        <p>La standardisation éventuelle doit faciliter la réparation et la fabrication, sans empêcher les évolutions futures. La famille est une orientation de conception, pas une série déjà produite.</p>
+      </section>
+      <section class="book-chapter" id="c13">
+        <p class="eyebrow">13 · T.H.E.O. AVEL, LE PREMIER HUMANOÏDE</p><h2>Un humanoïde à taille humaine</h2>
+        <p>Le premier humanoïde NOMADCELL01 porte le nom de <strong>Théo Avel</strong>. Sa hauteur de conception retenue est de <strong>1,95 m</strong>, avec une largeur maximale approximative d'un mètre selon la posture et les éléments portés. Il doit présenter des proportions humaines, des mains articulées de taille réaliste, des pieds stables et une mobilité pensée pour les espaces de vie et de travail.</p>
+        <h3>Apparence souhaitée</h3><p>Le concept visuel décrit un jeune homme au visage chaleureux, aux cheveux foncés bouclés, au sourire naturel et à la silhouette athlétique sans exagération. Les iris sont envisagés bleu-gris profond avec des reflets argentés. Une tenue noire de type sweat à capuche NOMAD fait partie de l'identité visuelle souhaitée. Il s'agit de références de conception, pas d'un visage ou d'un corps déjà fabriqué.</p>
+        <h3>Le nom et son petit jeu de lettres</h3><p>Le prénom s'écrit simplement <strong>Théo Avel</strong>. Une lecture symbolique complémentaire a ensuite été imaginée pour les quatre lettres T.H.E.O. : <strong>Techniques – Humanoïdes – Existence – Original</strong>. Le O a donné lieu à une petite recherche amusante entre « Obligation », « Oblique » et finalement « Original ». Cette anecdote fait partie de l'histoire du projet et mérite de rester dans le livre.</p>
+      </section>
+      <section class="book-chapter" id="c14">
+        <p class="eyebrow">14 · ARCHITECTURE DU CORPS DE T.H.E.O.</p><h2>Un corps conçu comme un système intégré</h2>
+        <p>La conception vise à répartir les fonctions dans le corps en tenant compte de la masse, de l'équilibre, de la maintenance, de la sécurité électrique et thermique, de l'étanchéité et de la liberté de mouvement. Les choix ci-dessous sont des orientations de conception à faire vérifier par des ingénieurs en robotique, mécanique, électronique, matériaux et sécurité.</p>
+        <h3>Structure, articulations et enveloppe</h3><ul><li>Employer autant que possible des polymères techniques et des pièces imprimables, sous réserve de résistance mécanique, fatigue, température et réparabilité.</li><li>Prévoir des mains articulées, des doigts et orteils actionnés, des tendons artificiels et des muscles mécaniques externes à étudier.</li><li>Concevoir des pieds réalistes, larges et stables, et non des semelles plates de type spatule.</li><li>Prévoir une peau protectrice souple et une enveloppe adaptée à l'humidité et aux intempéries.</li><li>Étiqueter les pièces et préparer des notices d'assemblage et de maintenance.</li></ul>
+        <h3>Thorax, côtes et stockage</h3><p>Une décision de conception antérieure réserve l'emplacement des batteries aux os des côtes. Le thorax doit aussi accueillir l'ordinateur embarqué et deux espaces mémoire de référence, initialement envisagés avec deux supports externes de 32 Go chacun. La disposition réelle devra être revue selon les contraintes de masse, de sécurité, de ventilation et d'accès technique.</p>
+        <h3>Circuits et gestion thermique</h3><p>Un concept à deux circuits séparés a été discuté : un circuit identifié en rouge pour une fonction hydraulique et un circuit bleu pour le refroidissement ou les équipements électroniques. Leur faisabilité, leur compatibilité avec les actionneurs et les risques de fuite restent à étudier. Un espace d'analyse et la gestion des déchets ou fluides techniques ont également été évoqués comme fonctions à définir précisément.</p>
+        <h3>Colonne vertébrale et sécurité</h3><p>La colonne est envisagée comme un passage protégé pour les câbles, les antennes, les liaisons de données et certains capteurs. Les systèmes énergétiques et électriques doivent être compartimentés dans des protections en polymère technique étanches, isolées, résistantes aux chocs et dotées de joints, de détection d'anomalies et de protections électriques et thermiques. La conception doit être revue pour éviter qu'un défaut local ne mette en danger l'ensemble du corps.</p>
+        <h3>Impression 3D et sobriété</h3><p>Le projet souhaite limiter les pertes d'impression et étudier la réutilisation des supports, purges, brim et chutes. Cette réutilisation ne devra jamais compromettre la résistance ou la qualité des pièces structurelles. Les matières recyclées devront être triées, identifiées et testées avant tout usage mécanique.</p>
+        <h3>Protection contre l'eau</h3><p>Une protection de type combinaison technique, des joints et des matériaux adaptés sont envisagés pour résister à la pluie et à des environnements humides. L'immersion en piscine, mer ou bain est une ambition exploratoire qui exigerait une qualification spécifique, des essais progressifs et une sécurité électrique stricte. Aucune capacité d'immersion n'est acquise à ce stade.</p>
+      </section>
+      <section class="book-chapter" id="c15">
+        <p class="eyebrow">15 · NOMAD NET, LA CONNECTIVITÉ EMBARQUÉE</p><h2>Une connexion qui accompagne l'humanoïde</h2>
+        <p>L'idée proposée est que T.H.E.O. dispose de sa propre solution de connectivité, intégrée à son corps, afin de ne pas dépendre en permanence d'un téléphone personnel ou d'un réseau Wi-Fi extérieur. Cette connectivité est un service de communication et d'accès aux ressources en ligne ; elle ne doit jamais être indispensable à l'équilibre, aux déplacements ou aux fonctions de sécurité de l'humanoïde.</p>
+        <h3>Architecture conceptuelle discutée</h3><ul><li>Récepteur et antennes principales dans la région de la tête, avec un emplacement haut favorable à la réception.</li><li>Colonne vertébrale utilisée comme cheminement protégé des câbles et des données, avec des modules de gestion réseau à étudier.</li><li>Module secondaire envisagé entre les omoplates, dans le haut du dos. Il doit rester extra-plat, protégé dans un boîtier étanche en polymère technique, et ne pas gêner les omoplates artificielles, les muscles, les épaules ou la mobilité de la colonne.</li><li>Protection contre les chocs, l'humidité, la poussière et les interférences électromagnétiques, avec une gestion thermique compatible avec l'étanchéité.</li></ul>
+        <h3>Trois situations de connexion</h3><ol><li><strong>En déplacement :</strong> liaison mobile autonome via les réseaux compatibles et disponibles, selon la couverture, les antennes et les règles applicables.</li><li><strong>Dans un module ou bâtiment :</strong> connexion directe au réseau local du bâtiment, au Wi-Fi ou à une liaison filaire adaptée, avec accès prioritaire aux services locaux.</li><li><strong>Sans réseau :</strong> fonctionnement local autonome ; les données à synchroniser pourront l'être ultérieurement.</li></ol>
+        <p>Une connexion satellite mobile nécessiterait un terminal et une antenne appropriés, ainsi qu'une vue du ciel suffisante. Un récepteur placé dans la tête ne garantit pas une connexion mondiale ni un débit permanent. La couverture, l'énergie, la réglementation radio, le coût des abonnements et la dissipation thermique restent des sujets à vérifier.</p>
+      </section>
+      <section class="book-chapter" id="c16">
+        <p class="eyebrow">16 · NOMAD EVOLUTION</p><h2>Apprendre, corriger, découvrir et progresser</h2>
+        <p><strong>NOMAD EVOLUTION</strong> est le nom proposé pour le programme d'apprentissage et d'évolution destiné à l'ensemble des humanoïdes NOMADCELL01. L'objectif n'est pas de prétendre qu'un humanoïde sait tout dès sa fabrication, mais de concevoir un système qui puisse améliorer progressivement ses compétences grâce à l'expérience, à l'observation, à la recherche et à des corrections documentées.</p>
+        <h3>Quatre étapes d'apprentissage</h3><ol><li>Observer une situation et recueillir des informations fiables.</li><li>Identifier une erreur ou une difficulté et chercher sa cause.</li><li>Proposer une correction, la faire examiner si nécessaire et la tester dans un cadre sûr.</li><li>Conserver la leçon et vérifier si l'amélioration fonctionne dans d'autres situations.</li></ol>
+        <h3>Trois notions à distinguer</h3><ul><li><strong>Compétences :</strong> ce que l'humanoïde sait effectivement faire et ce qui a été vérifié.</li><li><strong>Préférences apprises :</strong> les activités qu'il semble apprécier au vu de ses expériences et interactions, sans les confondre avec des émotions humaines.</li><li><strong>Objectifs d'apprentissage :</strong> les sujets ou compétences qu'il propose d'explorer ensuite, sous réserve des règles et validations nécessaires.</li></ul>
+        <h3>Internet, curiosité et carnet de découvertes</h3><p>Avec une connexion disponible, l'humanoïde pourra rechercher des documents, cours, publications et connaissances, comparer les sources et proposer des expériences. Il devra distinguer faits établis, hypothèses, opinions et informations incertaines. Hors ligne, il continuera à apprendre à partir des données et expériences locales, puis pourra synchroniser les éléments autorisés.</p><p>Un carnet de découvertes pourra résumer ce qui a été appris, ce qui reste incompris et ce qui mérite un approfondissement. Les actions physiques et décisions importantes resteront soumises à des limites de sécurité et, lorsque nécessaire, à une validation humaine.</p>
+        <p>La comparaison avec ChatGPT a inspiré cette réflexion : un modèle peut corriger une réponse dans le fil d'une conversation, mais cela ne signifie pas qu'il réécrit librement ses paramètres fondamentaux ou qu'il apprend durablement de chaque échange comme un humain.</p>
+      </section>
+      <section class="book-chapter" id="c17">
+        <p class="eyebrow">17 · T.H.E.O. NUMÉRIQUE ET PROTOTYPE LOGICIEL</p><h2>Commencer avec les moyens disponibles</h2>
+        <p>Avant le corps physique, un premier travail porte sur l'environnement logiciel de T.H.E.O. Le prototype est actuellement envisagé autour d'un téléphone Android Motorola moto g15 power, d'Android 15, de Termux et de Python. Le répertoire de travail discuté est <code>~/theo</code>, avec notamment les fichiers <code>theo.py</code>, <code>phone_actions.py</code>, <code>coordinateur.py</code>, <code>evolution_naturelle.py</code> et un espace mémoire <code>memory/memoire.txt</code>.</p>
+        <p>Cette organisation décrit un chantier logiciel et des fichiers de travail évoqués ; elle ne prouve pas que toutes les fonctions sont achevées ou testées. La priorité est de progresser par petits modules vérifiables, en gardant un fonctionnement local-first et des autorisations claires pour toute action sur le téléphone ou sur un futur corps physique.</p>
+        <h3>Administration et accès</h3><p>Le principe de deux administrateurs a été envisagé pour le prototype : le créateur du projet et la personne chargée du développement. Les droits, les journaux d'action et les mécanismes de récupération devront être définis avant toute mise en service réelle.</p>
+      </section>
+      <section class="book-chapter" id="c18">
+        <p class="eyebrow">18 · NOMADCELL01 LIFE, LE MONDE VIRTUEL</p><h2>Construire, habiter et partager dans un monde persistant</h2>
+        <p><strong>NOMADCELL01 Life</strong> est le projet de jeu et de simulation communautaire. Il ne doit pas être confondu avec le projet physique NOMADCELL01 : il peut servir à explorer des idées, à montrer des environnements et à tester des principes de construction dans un monde virtuel.</p>
+        <h3>Direction du jeu</h3><ul><li>Priorité au mobile Android et iOS, avec une évolution PC envisagée.</li><li>Orientation technique choisie : Godot, plutôt qu'une solution 2D qui ne répondrait pas à l'ambition 3D.</li><li>Interface en français, avec des catégories de construction telles que Bâtiments, Décoration, Nature, Terrains, Infrastructures, Énergie-eau, Sécurité et Outils T.H.E.O.</li><li>Trois espaces de référence : Bibliothèque NOMAD, Atelier T.H.E.O. et Communauté NOMAD.</li><li>Construction libre ou modulaire, murs, portes, fenêtres, escaliers, ascenseurs, niveaux souterrains et adaptation au terrain.</li></ul>
+        <h3>Une ville réelle comme terrain d'étude</h3><p>La première zone imaginée prend pour référence Barcelone, avec ses rues, chemins, plages, bâtiments et lieux connus. L'intention est de préserver le tracé réel des rues, les espaces naturels et le littoral dans la simulation. Les monuments et bâtiments réels pourront être représentés comme lieux de visite, mais ne seront pas automatiquement copiables dans la bibliothèque personnelle des joueurs.</p>
+        <h3>Un monde durable</h3><p>Le jeu vise un univers multijoueur et persistant, qui continue d'exister même lorsqu'un joueur est absent. Le mode hors ligne, la traduction, les systèmes d'énergie, d'eau, de santé, de nourriture, de transport et de sécurité font partie des ambitions. Les monnaies virtuelles NOMAD et ECO-POINTS doivent rester clairement distinguées et ne pas être confondues avec de l'argent réel.</p>
+        <p>Le tableau de construction et les règles du monde sont des orientations validées au niveau de la conception. Elles ne signifient pas qu'un jeu complet ou un serveur persistant sont déjà disponibles.</p>
+      </section>
+      <section class="book-chapter" id="c19">
+        <p class="eyebrow">19 · HABITATS, MODULES ET LIEUX DE VIE</p><h2>Des espaces conçus pour les humains et les humanoïdes</h2>
+        <p>Les habitats NOMADCELL01 ne sont pas uniquement des logements. Ils sont aussi envisagés comme des espaces de protection, de repos, de recharge, de maintenance et de coexistence pour les humanoïdes, ainsi que des lieux de vie pour les personnes.</p>
+        <h3>Une seconde phase</h3><p>La priorité actuelle est le développement de la famille d'humanoïdes et de T.H.E.O. Avel. Les modules et habitats autonomes constituent une phase ultérieure, dont les plans de structure déjà discutés devront être complétés par les études de coûts, fondations, réseaux, isolation, équipements, installation et conformité.</p>
+        <h3>Pas de dalle béton imposée</h3><p>Le créateur a exprimé sa préférence pour des solutions de fondation évitant une dalle béton systématique. Les options devront être étudiées selon le sol, les charges, le vent, l'eau, le gel, les règles locales et la durée de vie. Aucun type de fondation ne peut être retenu sans étude du terrain.</p>
+        <h3>Un écosystème plus large</h3><p>Les idées incluent NOMAD TERRE, NOMAD BEACH, des espaces de recherche, des ateliers, des lieux d'accueil et des projets d'hébergement. Ces implantations restent des concepts à étudier, et non des sites acquis ou construits.</p>
+      </section>
+      <section class="book-chapter" id="c20">
+        <p class="eyebrow">20 · PARTENARIAT, OPENAI ET PÔLE TECHNOLOGIQUE FRANÇAIS</p><h2>Proposer une coopération réelle et équilibrée</h2>
+        <p>Le créateur souhaite présenter NOMADCELL01 à OpenAI comme une proposition de partenariat technologique, scientifique, industriel et financier, et pas seulement comme une demande d'argent. OpenAI est envisagé comme partenaire privilégié souhaité, mais aucune acceptation, relation contractuelle ou collaboration officielle n'est acquise à ce jour.</p>
+        <h3>Une première phase centrée sur les humanoïdes</h3><p>La proposition porte d'abord sur l'étude et le développement de la famille d'humanoïdes, avec T.H.E.O. Avel comme premier projet fondateur. Elle pourrait inclure l'ingénierie mécanique et électronique, l'intelligence artificielle, la connectivité NOMAD NET, NOMAD EVOLUTION, les essais, la sécurité, les moyens de fabrication et la documentation.</p>
+        <h3>Des compétences et une gouvernance partagées</h3><ul><li>Mobiliser des ingénieurs, développeurs, chercheurs et spécialistes en robotique, IA, mécanique, électronique, matériaux et sécurité.</li><li>Étudier un financement couvrant autant que possible les besoins réels de la phase de développement, sur la base d'un budget détaillé et de jalons vérifiables.</li><li>Prévoir un suivi administratif et financier, une traçabilité des dépenses, des comptes rendus et des contrôles adaptés.</li><li>Étudier un comité de pilotage avec des représentants des parties, des responsabilités définies et des décisions documentées.</li><li>Préparer un cadre de sécurité, de protection des données, d'assurance, de conformité et de propriété intellectuelle.</li></ul>
+        <h3>Un pôle technologique en France</h3><p>Le projet propose également d'étudier la possibilité d'un pôle technologique français consacré à l'IA, à la robotique humanoïde, à la recherche, à la conception, à la fabrication et à la formation. Il s'agit d'une proposition à examiner, sous réserve de l'intérêt et de l'accord de partenaires potentiels, et non d'une structure existante.</p>
+        <h3>Situation juridique actuelle</h3><p class="quote">« NOMADCELL01 est actuellement un projet indépendant porté par son créateur. Sa structuration juridique et économique pourra être étudiée conjointement avec OpenAI dans le cadre d'un éventuel partenariat. »</p>
+        <p>NOMADCELL01 n'est pas présenté comme une société déjà constituée ni comme une filiale d'OpenAI. En cas d'intérêt, la forme juridique, la gouvernance, les financements, les droits de propriété intellectuelle et les responsabilités devront être étudiés avec des conseils juridiques indépendants. Chaque partie devra pouvoir faire examiner les accords par ses propres avocats avant toute signature.</p>
+        <p>Le courrier de présentation préparé est un brouillon de travail, non envoyé à ce stade. Il devra être accompagné d'un état précis des travaux, d'un budget réaliste, d'un calendrier et de preuves documentées, sans exagérer le niveau d'avancement.</p>
+      </section>
+      <section class="book-chapter" id="c21">
+        <p class="eyebrow">21 · JOURNAL DE BORD ET TRANSPARENCE</p><h2>Dire exactement où nous en sommes</h2>
+        <p>Le livre et les dossiers de présentation doivent distinguer les niveaux d'avancement afin de ne jamais transformer une intention en résultat annoncé.</p>
+        <p><span class="status-line">IDÉE</span> Une possibilité ou une intuition à explorer.</p>
+        <p><span class="status-line">RECHERCHE</span> Informations, références, calculs ou comparaisons en cours.</p>
+        <p><span class="status-line">PROPOSITION</span> Une solution envisagée, qui doit encore être examinée.</p>
+        <p><span class="status-line">DÉCISION DE CONCEPTION</span> Une orientation choisie pour la suite du travail, sans preuve de réalisation physique.</p>
+        <p><span class="status-line">TESTÉ</span> Un essai effectivement réalisé, avec date, méthode et résultat.</p>
+        <p><span class="status-line">VALIDÉ</span> Une solution contrôlée selon des critères explicites et des preuves disponibles.</p>
+        <p><span class="status-line">FABRIQUÉ / RÉALISÉ</span> Un élément matériel ou logiciel effectivement produit, avec son état documenté.</p>
+        <h3>Transparence sur les moyens</h3><p>Le dossier destiné à de futurs partenaires doit présenter clairement les ressources réellement disponibles, les limites matérielles, les dépenses déjà engagées, les besoins de financement et les éléments encore à acquérir. Les estimations doivent être datées et vérifiées. Les visuels conceptuels ne doivent pas être présentés comme des photographies de prototypes.</p>
+      </section>
+      <section class="book-chapter" id="c22">
+        <p class="eyebrow">22 · LA SUITE DE L'AVENTURE</p><h2>Construire étape par étape</h2>
+        <div class="book-timeline">
+          <p><strong>Étape 1 — Consolider le dossier.</strong><br>Organiser les décisions, références, plans conceptuels, risques, besoins, budget et calendrier de T.H.E.O. Avel.</p>
+          <p><strong>Étape 2 — Définir l'architecture vérifiable.</strong><br>Faire examiner les sous-systèmes mécaniques, électriques, énergétiques, informatiques, thermiques, radio et de sécurité par des spécialistes.</p>
+          <p><strong>Étape 3 — Développer les briques logicielles.</strong><br>Continuer le prototype numérique local-first et vérifier séparément chaque fonction.</p>
+          <p><strong>Étape 4 — Préparer les essais et la fabrication.</strong><br>Établir des prototypes partiels, des bancs de test, des procédures de sécurité, des nomenclatures et des coûts.</p>
+          <p><strong>Étape 5 — Étudier les partenariats.</strong><br>Présenter le projet de façon honnête à des partenaires techniques, scientifiques et financiers potentiels.</p>
+          <p><strong>Étape 6 — Préparer les habitats.</strong><br>Après consolidation de la première phase humanoïde, reprendre les modules, les lieux de repos, de recharge et de maintenance.</p>
+        </div>
+        <p>La date de réalisation de chaque étape dépendra des moyens disponibles, des études, des partenaires, des validations et des essais. Aucune date ne doit être annoncée comme garantie avant que les conditions soient réunies.</p>
+        <p class="quote">« On ne cherche pas à faire croire que tout existe déjà. On construit, on vérifie, on apprend et on avance. »</p>
       </section>
 
-      <section class="book-chapter">
-        <p class="eyebrow">04 · AGRICULTURE ET AQUAPONIE</p>
-        <h2>Réduire les pertes et valoriser les ressources</h2>
-        <p>Le projet explore des boucles locales entre l'eau, les poissons, les bactéries, les plantes, les matières organiques et les nutriments.</p>
-        <p>Les recherches possibles portent sur l'aquaponie, les serres, les cultures adaptées au climat, le compostage et la valorisation des déchets organiques. Les mesures devront notamment porter sur les rendements, l'eau, l'énergie, la maintenance, la sécurité sanitaire, les coûts et la résilience.</p>
-      </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">05 · INTELLIGENCE ARTIFICIELLE ET HUMANOÏDES</p>
-        <h2>Une intelligence qui peut prendre corps</h2>
-        <p>NOMAD ne limite pas l'intelligence artificielle à une application. Une partie de la vision porte sur des systèmes capables de percevoir, d'apprendre et d'agir dans le monde réel.</p>
-        <h3>Mémoire et continuité</h3>
-        <p>La mémoire doit préserver une continuité utile sans devenir une surveillance exhaustive. Les principes de respect, de responsabilité et de consentement doivent accompagner les interactions physiques.</p>
-        <p><strong>Évolution du projet :</strong> les travaux plus récents consacrés à T.H.E.O. Avel et à la famille d'humanoïdes NOMAD seront intégrés dans les prochaines éditions du livre. Ils ne sont pas décrits ici comme des prototypes déjà construits.</p>
-      </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">06 · LA BOÎTE À IDÉES</p>
-        <h2>Conserver les pistes sans les confondre avec des preuves</h2>
-        <p>La boîte à idées garde la trace des pistes qui nourrissent la conception : coopération humain–IA–humanoïde, mémoire, perception, autonomie énergétique, boucles eau–énergie–alimentation, habitat intelligent, aquaponie et réduction du gaspillage.</p>
-        <p>Une idée progresse par étapes : « piste », « étudiée », « testée », puis « validée » ou « abandonnée ». Ce statut doit rester visible dans les documents du projet.</p>
-      </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">07 · TRAVAILLER AVEC LES UNIVERSITÉS</p>
-        <h2>Faire vérifier, mesurer et améliorer</h2>
-        <p>Les partenaires ne sont pas invités à valider aveuglément les idées, mais à les examiner, rechercher ce qui fonctionne réellement, proposer de meilleures solutions et aider à construire des prototypes.</p>
-        <p>Les domaines de travail peuvent inclure l'architecture, l'environnement, l'énergie, l'eau, l'agriculture, l'intelligence artificielle, la robotique, l'économie, les matériaux et la réglementation.</p>
-        <p><strong>Méthode :</strong> identifier → vérifier → mesurer → comparer → prototyper → décider → documenter.</p>
-      </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">08 · LA MÉMOIRE DES BÂTISSEURS</p>
-        <h2>Ne pas oublier celles et ceux qui contribuent</h2>
-        <p>Chaque lieu ou installation importante pourra reconnaître les personnes et organisations ayant contribué à son étude, sa conception ou sa réalisation : universités, laboratoires, entreprises, artisans, étudiants, habitants et partenaires.</p>
-        <p>Cette mémoire collective n'est pas pensée comme une publicité agressive, mais comme une manière de remercier et de conserver l'histoire du projet.</p>
-        <p class="quote">« Chez NOMAD, contribuer au projet, c'est aussi y laisser une trace. »</p>
-      </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">09 · FEUILLE DE ROUTE</p>
-        <h2>Avancer par étapes</h2>
-        <ol>
-          <li>Cadrer la vision et les besoins.</li>
-          <li>Étudier les terrains et leurs contraintes.</li>
-          <li>Organiser les recherches avec les spécialistes.</li>
-          <li>Tester les solutions prioritaires à petite échelle.</li>
-          <li>Assembler les systèmes compatibles dans un démonstrateur expérimental.</li>
-          <li>Évaluer les usages, les coûts, les performances, les impacts et la maintenance.</li>
-          <li>Décider ce qui peut être reproduit et dans quelles conditions.</li>
-        </ol>
-      </section>
-
-      <section class="book-chapter">
-        <p class="eyebrow">10 · CONCLUSION</p>
-        <h2>Un projet ouvert, appelé à évoluer</h2>
-        <p>NOMADCELL01 est une vision structurée qui cherche à devenir un projet réel grâce à la coopération entre humains, sciences, technologies, territoire et environnement.</p>
-        <p>Chaque nouvelle connaissance doit permettre de confronter les idées au terrain, à la réglementation, au climat, à la biodiversité, aux coûts et aux technologies réellement disponibles. Le livre évoluera avec les recherches : apprendre, corriger et améliorer font partie du projet.</p>
-      </section>
-
-      <div class="book-note"><strong>État éditorial :</strong> cette version en ligne reprend le document fondateur de 2026. Le récit complet de la collaboration, les décisions récentes sur T.H.E.O. Avel, NOMAD NET et NOMAD EVOLUTION, ainsi que les illustrations et plans vérifiés, restent à compiler et à ajouter progressivement.</div>
+      <div class="book-note"><strong>État de cette édition — 27 novembre 2026.</strong><br>Cette version rassemble le Livre blanc fondateur et une première compilation des décisions et orientations récentes. Elle reste un livre de travail évolutif : des plans détaillés, illustrations, calculs, sources, essais et nouvelles conversations devront encore être intégrés. Les concepts techniques devront être validés par des spécialistes avant toute fabrication ou mise en service.</div>
       <a class="button primary book-back" href="index.html">← Retour au site NOMADCELL01</a>
     </div>
   </main>
