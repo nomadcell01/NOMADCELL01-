@@ -31,7 +31,7 @@
     .book-timeline{border-left:1px solid var(--line);margin:22px 0 22px 8px;padding-left:22px}
     .book-timeline p{margin:0 0 18px}
     @media(max-width:600px){.book-hero{padding:65px 6vw 45px}.book-wrap{padding:45px 6vw}}
-  </style>
+  .book-figure{margin:28px 0;padding:16px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.025)}.book-figure img{display:block;width:100%;height:auto;max-height:850px;object-fit:contain}.book-figure figcaption{margin-top:12px;color:var(--muted);font-size:.9rem;line-height:1.5}</style>
 </head>
 <body>
   <header class="site-header">
@@ -48,6 +48,32 @@
       <div class="book-meta"><span>Édition évolutive · 30 novembre 2026</span><span>Version de travail enrichie</span><span>Projet indépendant</span></div>
     </section>
     <div class="book-wrap">
+
+
+<section class="book-chapter" id="c28">
+<p class="eyebrow">28 · T.H.E.O. AVEL · ÉTUDE ANATOMIQUE ET STRUCTURELLE</p>
+<h2>Étude globale du squelette humanoïde</h2>
+<p>Le travail de conception est étendu à l'ensemble du corps de T.H.E.O. Avel : tête, cou, tronc, colonne vertébrale, cage thoracique, bassin, membres supérieurs et inférieurs, mains, pieds et orteils. L'objectif est de réfléchir à une architecture cohérente dans laquelle chaque segment, chaque articulation et chaque interface mécanique trouve sa place.</p>
+<figure class="book-figure"><img src="assets/theo-squelette-conceptuel.svg" alt="Schéma conceptuel de face du squelette humanoïde complet de T.H.E.O. Avel"><figcaption>Schéma de principe : repérage des grandes zones anatomiques et articulations. Il ne s'agit pas d'un plan de fabrication ni d'un dessin coté.</figcaption></figure>
+<h3>1. Tête et cou</h3>
+<ul><li>Structure porteuse du crâne et interfaces de fixation des capteurs.</li><li>Supports des globes oculaires, de la mâchoire et des éléments d'expression.</li><li>Cou articulé, avec étude des amplitudes, du maintien de la tête, du passage des câbles et des dispositifs de limitation mécanique.</li></ul>
+<h3>2. Tronc et squelette axial</h3>
+<ul><li>Colonne vertébrale segmentée : rigidité, flexion contrôlée, torsion limitée et cheminement protégé des câbles.</li><li>Cage thoracique : protection des composants internes et points d'ancrage des épaules.</li><li>Bassin : liaison porteuse entre le tronc et les deux jambes, avec répartition des charges et accès à la maintenance.</li></ul>
+<h3>3. Bras et mains</h3>
+<ul><li>Épaules, bras, coudes, avant-bras et poignets : axes de rotation, amplitudes utiles, butées et protections contre les pincements.</li><li>Paumes, pouces et doigts articulés : étude séparée des phalanges, de la préhension, du retour sensoriel et des efforts admissibles.</li></ul>
+<h3>4. Jambes, pieds et orteils</h3>
+<ul><li>Hanches, cuisses, genoux, tibias et chevilles : stabilité, équilibre, répartition des efforts et prévention des chutes.</li><li>Pieds : talon, voûte plantaire, surface d'appui et déroulé du pas.</li><li>Orteils articulés : contribution éventuelle à l'équilibre et à l'adaptation aux surfaces, à confirmer par simulation et essais.</li></ul>
+<figure class="book-figure"><img src="assets/theo-mains-pieds-articulations.svg" alt="Schéma conceptuel des articulations de la main, des doigts, du pied et des orteils"><figcaption>Étude séparée des extrémités : les formes et articulations sont illustratives, sans dimensions ni mécanismes validés.</figcaption></figure>
+<h3>5. Méthode de conception et outils</h3>
+<p>Bezier Split Desk pourra être utilisé pour calculer et découper des courbes de Bézier cubiques en 2D, échantillonner des trajectoires et estimer leur longueur par somme de segments. Ces calculs peuvent aider à préparer certaines trajectoires géométriques ou formes de pièces. L'outil ne constitue pas un simulateur biomécanique 3D, ne calcule pas à lui seul les efforts, les couples moteurs, les collisions ou la résistance des matériaux et ne commande aucun actionneur.</p>
+<p>Les études devront ensuite être complétées par des modèles 3D, des calculs de cinématique, des simulations mécaniques et des essais instrumentés. Les limites de mouvement, les charges, les températures, la sécurité électrique et la sécurité des personnes devront être examinées par des spécialistes avant toute fabrication ou mise en mouvement réelle.</p>
+<h3>6. Statut et transparence</h3>
+<p><span class="status-line">CONCEPT DE CONCEPTION</span> Le périmètre d'étude du squelette complet est défini comme base de travail.</p>
+<p><span class="status-line">SCHÉMAS CONCEPTUELS</span> Les illustrations de ce chapitre servent au repérage des zones anatomiques. Elles ne sont ni cotées, ni dimensionnées, ni validées mécaniquement.</p>
+<p><span class="status-line">À ÉTUDIER</span> Géométrie détaillée, matériaux, degrés de liberté, actionneurs, capteurs, tolérances, charges, protections, maintenabilité et protocoles d'essai.</p>
+<p><span class="status-line">NON FABRIQUÉ / NON TESTÉ</span> Aucun squelette complet correspondant à ces schémas n'est présenté comme fabriqué, assemblé ou testé à ce stade.</p>
+<p>Cette démarche reste une initiative autodidacte de conception et de documentation. Elle ne prétend pas remplacer le travail d'ingénieurs en biomécanique, robotique, matériaux ou sécurité : leur expertise sera indispensable pour transformer les pistes en solutions fiables.</p>
+</section>
 
 <section class="book-chapter" id="c27">
 <p class="eyebrow">27 · ORGANISATION NUMÉRIQUE · ASSISTANTS SPÉCIALISÉS</p>
@@ -79,7 +105,7 @@
 
       <h2>Sommaire</h2>
       <nav class="book-index" aria-label="Sommaire du livre">
-        <a href="#c1">01 · Vision et identité</a><a href="#c2">02 · Village NOMADCELL01</a><a href="#c3">03 · Eau, énergie, ressources</a><a href="#c4">04 · Agriculture et aquaponie</a><a href="#c5">05 · IA et humanoïdes</a><a href="#c6">06 · Boîte à idées</a><a href="#c7">07 · Universités et recherche</a><a href="#c8">08 · Mémoire des bâtisseurs</a><a href="#c9">09 · Feuille de route fondatrice</a><a href="#c10">10 · Conclusion fondatrice</a><a href="#c11">11 · Notre collaboration</a><a href="#c12">12 · La famille d'humanoïdes</a><a href="#c13">13 · T.H.E.O. Avel</a><a href="#c14">14 · Architecture du corps</a><a href="#c15">15 · NOMAD NET</a><a href="#c16">16 · NOMAD EVOLUTION</a><a href="#c17">17 · T.H.E.O. numérique</a><a href="#c18">18 · NOMADCELL01 Life</a><a href="#c19">19 · Les habitats et modules</a><a href="#c20">20 · Partenariat et pôle français</a><a href="#c21">21 · Journal de bord</a><a href="#c22">22 · La suite de l'aventure</a><a href="#c23">23 · NOMADCELL01 MOTION CONTROL</a><a href="#c24">24 · Veille stratégique : Genesis AI et Eno</a><a href="#c25">25 · Charte de transparence</a> <a href="#c26">26 · Le fondateur autodidacte et la vision illustrée</a>
+        <a href="#c1">01 · Vision et identité</a><a href="#c2">02 · Village NOMADCELL01</a><a href="#c3">03 · Eau, énergie, ressources</a><a href="#c4">04 · Agriculture et aquaponie</a><a href="#c5">05 · IA et humanoïdes</a><a href="#c6">06 · Boîte à idées</a><a href="#c7">07 · Universités et recherche</a><a href="#c8">08 · Mémoire des bâtisseurs</a><a href="#c9">09 · Feuille de route fondatrice</a><a href="#c10">10 · Conclusion fondatrice</a><a href="#c11">11 · Notre collaboration</a><a href="#c12">12 · La famille d'humanoïdes</a><a href="#c13">13 · T.H.E.O. Avel</a><a href="#c14">14 · Architecture du corps</a><a href="#c15">15 · NOMAD NET</a><a href="#c16">16 · NOMAD EVOLUTION</a><a href="#c17">17 · T.H.E.O. numérique</a><a href="#c18">18 · NOMADCELL01 Life</a><a href="#c19">19 · Les habitats et modules</a><a href="#c20">20 · Partenariat et pôle français</a><a href="#c21">21 · Journal de bord</a><a href="#c22">22 · La suite de l'aventure</a><a href="#c23">23 · NOMADCELL01 MOTION CONTROL</a><a href="#c24">24 · Veille stratégique : Genesis AI et Eno</a><a href="#c25">25 · Charte de transparence</a> <a href="#c26">26 · Le fondateur autodidacte et la vision illustrée</a><a href="#c27">27 · Assistants spécialisés</a><a href="#c28">28 · Squelette complet de T.H.E.O. Avel</a>
       </nav>
 
       <section class="book-chapter" id="c1">
