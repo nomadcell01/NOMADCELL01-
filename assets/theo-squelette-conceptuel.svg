@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1320" role="img" aria-labelledby="t d">
+<title id="t">Étude conceptuelle du squelette de T.H.E.O. Avel</title>
+<desc id="d">Schéma frontal d'un humanoïde avec tête, cou, cage thoracique, colonne vertébrale, bassin, bras, mains, jambes, pieds et orteils repérés. Les formes sont conceptuelles et non dimensionnées.</desc>
+<defs><style>
+.bg{fill:#07141d}.bone{fill:#d7e6e9;stroke:#8fb4c0;stroke-width:5;stroke-linejoin:round}.joint{fill:#63d8ed;stroke:#c6f7ff;stroke-width:3}.line{stroke:#62d5e8;stroke-width:2.5;fill:none}.label{fill:#effaff;font: bold 22px Arial,sans-serif}.sub{fill:#a9c5cf;font:16px Arial,sans-serif}.num{fill:#07141d;font:bold 17px Arial,sans-serif}
+</style></defs>
+<rect class="bg" width="900" height="1320" rx="28"/>
+<text x="450" y="52" text-anchor="middle" class="label" font-size="28">T.H.E.O. AVEL · SQUELETTE HUMANOÏDE</text>
+<text x="450" y="82" text-anchor="middle" class="sub">Vue frontale · schéma de principe non dimensionné</text>
+<!-- skull -->
+<path class="bone" d="M398 125 Q450 88 502 125 Q530 155 514 207 Q502 242 450 250 Q398 242 386 207 Q370 155 398 125Z"/>
+<path class="line" d="M410 184 Q450 200 490 184 M450 112 V238"/>
+<circle class="joint" cx="450" cy="254" r="13"/>
+<!-- neck -->
+<path class="bone" d="M425 260 L475 260 L480 306 L420 306Z"/>
+<!-- clavicles shoulder -->
+<path class="bone" d="M420 305 Q370 290 322 318 L335 337 Q380 323 430 338Z"/>
+<path class="bone" d="M480 305 Q530 290 578 318 L565 337 Q520 323 470 338Z"/>
+<!-- ribs -->
+<path class="bone" d="M425 326 Q350 335 355 425 Q360 493 430 520 L438 496 Q390 469 388 419 Q388 367 430 355Z"/>
+<path class="bone" d="M475 326 Q550 335 545 425 Q540 493 470 520 L462 496 Q510 469 512 419 Q512 367 470 355Z"/>
+<path class="line" d="M450 310 V548"/>
+<path class="bone" d="M442 330 L458 330 L458 530 L442 530Z"/>
+<!-- sternum -->
+<path class="bone" d="M441 330 L459 330 L464 465 L450 490 L436 465Z"/>
+<!-- arms upper/lower -->
+<circle class="joint" cx="325" cy="330" r="19"/><circle class="joint" cx="575" cy="330" r="19"/>
+<path class="bone" d="M312 350 L285 482 L307 488 L341 356Z"/>
+<path class="bone" d="M588 350 L615 482 L593 488 L559 356Z"/>
+<circle class="joint" cx="296" cy="492" r="17"/><circle class="joint" cx="604" cy="492" r="17"/>
+<path class="bone" d="M284 510 L255 650 L276 656 L310 514Z"/>
+<path class="bone" d="M616 510 L645 650 L624 656 L590 514Z"/>
+<circle class="joint" cx="265" cy="660" r="13"/><circle class="joint" cx="635" cy="660" r="13"/>
+<!-- hands palms and fingers -->
+<path class="bone" d="M244 670 Q220 680 222 714 L234 747 L263 742 L278 704 L270 675Z"/>
+<path class="bone" d="M656 670 Q680 680 678 714 L666 747 L637 742 L622 704 L630 675Z"/>
+<g class="bone"><path d="M229 708 L215 758 L226 763 L243 716Z"/><path d="M242 728 L238 782 L251 784 L256 735Z"/><path d="M257 730 L259 786 L272 784 L271 730Z"/><path d="M270 715 L282 766 L294 761 L283 708Z"/><path d="M671 708 L685 758 L674 763 L657 716Z"/><path d="M658 728 L662 782 L649 784 L644 735Z"/><path d="M643 730 L641 786 L628 784 L629 730Z"/><path d="M630 715 L618 766 L606 761 L617 708Z"/></g>
+<!-- pelvis -->
+<path class="bone" d="M390 525 Q350 535 365 590 Q380 625 430 625 L450 598 L470 625 Q520 625 535 590 Q550 535 510 525 L485 550 L415 550Z"/>
+<circle class="joint" cx="390" cy="572" r="18"/><circle class="joint" cx="510" cy="572" r="18"/>
+<!-- legs -->
+<path class="bone" d="M385 590 L355 785 L385 792 L418 600Z"/>
+<path class="bone" d="M515 590 L545 785 L515 792 L482 600Z"/>
+<circle class="joint" cx="370" cy="800" r="20"/><circle class="joint" cx="530" cy="800" r="20"/>
+<path class="bone" d="M358 820 L340 1020 L370 1025 L389 820Z"/>
+<path class="bone" d="M542 820 L560 1020 L530 1025 L511 820Z"/>
+<circle class="joint" cx="355" cy="1035" r="16"/><circle class="joint" cx="545" cy="1035" r="16"/>
+<!-- feet and toes -->
+<path class="bone" d="M340 1045 Q315 1070 306 1115 L318 1135 L390 1135 L377 1070 L370 1045Z"/>
+<path class="bone" d="M560 1045 Q585 1070 594 1115 L582 1135 L510 1135 L523 1070 L530 1045Z"/>
+<g class="bone"><path d="M316 1120 L292 1160 L305 1170 L330 1136Z"/><path d="M332 1130 L320 1178 L333 1182 L347 1137Z"/><path d="M350 1134 L346 1185 L359 1185 L363 1135Z"/><path d="M369 1134 L372 1178 L385 1175 L381 1132Z"/><path d="M584 1120 L608 1160 L595 1170 L570 1136Z"/><path d="M568 1130 L580 1178 L567 1182 L553 1137Z"/><path d="M550 1134 L554 1185 L541 1185 L537 1135Z"/><path d="M531 1134 L528 1178 L515 1175 L519 1132Z"/></g>
+<!-- callout labels -->
+<g class="line"><path d="M505 166 H690"/><path d="M480 281 H690"/><path d="M545 410 H690"/><path d="M510 570 H690"/><path d="M604 492 H760"/><path d="M635 660 H760"/><path d="M530 800 H690"/><path d="M545 1035 H690"/><path d="M590 1150 H690"/><path d="M355 1035 H180"/><path d="M265 660 H140"/><path d="M296 492 H140"/></g>
+<g class="label"><text x="700" y="173">Tête</text><text x="700" y="288">Cou</text><text x="700" y="417">Cage thoracique</text><text x="700" y="577">Bassin</text><text x="770" y="499">Coude</text><text x="770" y="667">Poignet</text><text x="700" y="807">Genou</text><text x="700" y="1042">Cheville</text><text x="700" y="1157">Pied / orteils</text><text x="35" y="1042">Jambe</text><text x="35" y="667">Main</text><text x="35" y="499">Avant-bras</text></g>
+<text x="450" y="1260" text-anchor="middle" class="sub">Repères fonctionnels : axes, articulations, volumes et interfaces à définir.</text>
+<text x="450" y="1285" text-anchor="middle" class="sub">Illustration de conception · aucune dimension mécanique validée.</text>
+</svg>
