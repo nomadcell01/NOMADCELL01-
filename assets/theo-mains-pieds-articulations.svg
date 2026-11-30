@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="t d">
+<title id="t">Étude des extrémités et articulations de T.H.E.O. Avel</title>
+<desc id="d">Schéma conceptuel de la main et du pied humanoïdes avec doigts, pouce, phalanges, métacarpiens, orteils, voûte plantaire, talon et zones d'articulation.</desc>
+<defs><style>.bg{fill:#07141d}.bone{fill:#d7e6e9;stroke:#8fb4c0;stroke-width:5;stroke-linejoin:round}.joint{fill:#63d8ed;stroke:#c6f7ff;stroke-width:3}.line{stroke:#62d5e8;stroke-width:2.5;fill:none}.label{fill:#effaff;font:bold 21px Arial,sans-serif}.sub{fill:#a9c5cf;font:16px Arial,sans-serif}</style></defs>
+<rect class="bg" width="1200" height="760" rx="28"/>
+<text x="600" y="50" text-anchor="middle" class="label" font-size="28">T.H.E.O. AVEL · MAINS, PIEDS ET ORTEILS</text>
+<text x="300" y="100" text-anchor="middle" class="label">Main · vue palmaire</text>
+<text x="900" y="100" text-anchor="middle" class="label">Pied · vue supérieure simplifiée</text>
+<!-- hand palm -->
+<path class="bone" d="M220 390 Q190 350 205 300 Q215 270 245 280 L260 350 L270 180 Q275 145 300 150 Q325 155 320 190 L315 320 L330 130 Q335 95 360 100 Q385 105 380 140 L370 325 L395 155 Q402 125 425 135 Q448 145 435 180 L410 340 L445 220 Q460 195 480 210 Q500 225 480 260 L445 390 Q430 455 365 475 L285 455 Q235 440 220 390Z"/>
+<path class="bone" d="M220 365 Q170 340 145 385 Q130 415 160 440 L230 455 L260 410Z"/>
+<g class="joint"><circle cx="290" cy="190" r="9"/><circle cx="300" cy="260" r="9"/><circle cx="350" cy="145" r="9"/><circle cx="350" cy="250" r="9"/><circle cx="415" cy="180" r="9"/><circle cx="400" cy="270" r="9"/><circle cx="460" cy="250" r="9"/></g>
+<path class="line" d="M300 190 L300 260 M350 145 L350 250 M415 180 L400 270"/>
+<g class="line"><path d="M300 190 H90"/><path d="M350 145 H90"/><path d="M165 410 H70"/><path d="M365 465 V560"/></g>
+<g class="label"><text x="25" y="185">Phalanges</text><text x="25" y="140">Doigts</text><text x="25" y="415">Pouce</text><text x="380" y="575">Paume</text></g>
+<text x="300" y="625" text-anchor="middle" class="sub">À étudier : préhension, force, amplitude, retour tactile.</text>
+<!-- foot -->
+<path class="bone" d="M840 540 Q815 500 830 420 L850 300 Q860 250 885 245 Q910 245 915 280 L900 400 L930 250 Q940 220 965 230 Q990 240 980 275 L955 405 L1000 275 Q1015 250 1035 265 Q1055 280 1035 315 L990 430 L1060 335 Q1080 315 1095 335 Q1110 355 1085 385 L1015 480 Q975 555 905 565Z"/>
+<path class="bone" d="M840 530 Q800 570 820 610 Q850 650 940 640 L1010 590 L995 535Z"/>
+<g class="joint"><circle cx="875" cy="300" r="9"/><circle cx="925" cy="290" r="9"/><circle cx="970" cy="290" r="9"/><circle cx="1018" cy="310" r="9"/><circle cx="1070" cy="355" r="9"/></g>
+<path class="line" d="M875 300 L850 430 M925 290 L900 420 M970 290 L945 430 M1018 310 L980 450"/>
+<g class="line"><path d="M1080 355 H1150"/><path d="M930 625 H1130"/><path d="M835 570 H710"/></g>
+<g class="label"><text x="1045" y="340">Orteils</text><text x="1000" y="675">Voûte plantaire</text><text x="690" y="575">Talon</text></g>
+<text x="900" y="710" text-anchor="middle" class="sub">À étudier : appui, équilibre, déroulé du pas, stabilité et protection.</text>
+</svg>
