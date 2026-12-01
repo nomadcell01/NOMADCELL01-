@@ -39,3 +39,8 @@
 .game-visual:before{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(86,220,255,.28);border-radius:50%;box-shadow:0 0 80px rgba(86,220,255,.12),inset 0 0 60px rgba(86,220,255,.06)}
 .game-visual span,.game-visual strong,.game-visual small{position:relative;z-index:1}.game-visual span{font-size:4rem}.game-visual strong{font-size:2rem;letter-spacing:.12em;color:var(--cyan2)}.game-visual small{color:var(--muted);letter-spacing:.14em}.game-copy{padding:48px}.game-copy h3{font-size:2rem;margin-top:0}.game-copy p{color:var(--muted)}.game-tags{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0}.game-tags span{padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:rgba(8,25,31,.7);font-size:.82rem;color:#c7dce2}
 @media(max-width:850px){.game-box{grid-template-columns:1fr}.game-visual{min-height:280px;border-right:0;border-bottom:1px solid var(--line)}.game-copy{padding:32px}}
+
+/* NOMADCELL01 — signature visuelle or et bleu électrique */
+.logo-mark{border-color:#168bff;color:#d4af37;box-shadow:0 0 22px rgba(22,139,255,.28)}
+.logo-name{color:#d4af37}
+.logo-blue{color:#168bff}
