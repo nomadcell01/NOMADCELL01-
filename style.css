@@ -49,3 +49,9 @@
 .site-header .logo{display:flex;align-items:center;flex:0 0 auto;line-height:0}
 .site-header .logo img{display:block;width:178px;height:auto;max-height:58px;object-fit:contain}
 @media(max-width:520px){.site-header .logo img{width:150px;max-height:48px}}
+
+/* Boutique NOMADCELL01 — repère visuel distinct dans la navigation et l'accueil */
+nav a.boutique-nav{color:#f2c94c;font-weight:900;padding:6px 12px;border:1px solid rgba(22,139,255,.75);border-radius:999px;background:linear-gradient(110deg,rgba(212,175,55,.13),rgba(22,139,255,.13));text-shadow:0 0 12px rgba(22,139,255,.35);box-shadow:0 0 14px rgba(22,139,255,.12)}
+nav a.boutique-nav:hover{color:#fff1ad;border-color:#168bff;background:linear-gradient(110deg,rgba(212,175,55,.24),rgba(22,139,255,.24))}
+.button.boutique-cta{border-color:#d4af37;color:#f2d675;background:linear-gradient(110deg,rgba(212,175,55,.18),rgba(22,139,255,.16));box-shadow:inset 0 0 18px rgba(22,139,255,.08),0 0 18px rgba(212,175,55,.1)}
+.button.boutique-cta:hover{border-color:#168bff;color:#fff1ad;box-shadow:0 0 24px rgba(22,139,255,.24)}
